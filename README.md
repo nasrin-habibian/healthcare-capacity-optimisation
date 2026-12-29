@@ -1,5 +1,5 @@
 # Cross-Border Healthcare Capacity Planning and Patient Flow Optimisation
-
+![Automated Tests](https://github.com/nasrin-habibian/healthcare-capacity-optimisation/actions/workflows/tests.yml/badge.svg)
 **A reproducible simulation-based framework for collaborative healthcare resource allocation.**
 
 This research portfolio project studies how two neighbouring healthcare systems can coordinate hospital and step-down capacity when demand is variable and resources are constrained. It combines a discrete-event simulation (DES), a mixed-integer capacity-allocation model, and scenario-based experiments.
