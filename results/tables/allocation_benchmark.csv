@@ -1,0 +1,3 @@
+scenario,total_assigned,total_unmet,objective_value,A,B,A_to_A,A_to_B,B_to_A,B_to_B
+independent,420,90,90000.0,90,0,240,0,0,180
+collaboration,465,45,45090.0,45,0,240,45,0,180
